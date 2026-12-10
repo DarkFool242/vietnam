@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive, nosnippet" />
+  <meta name="googlebot" content="noindex, nofollow" />
+  <title>Vietnam & Ho Chi Minh-staden 2027 — Privat Reseguide</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="pill pill-private">🔒 Privat guide · noindex</span>
+        <span class="pill pill-date">Uppdaterad &amp; verifierad dec 2026 (inför mars 2027)</span>
+      </div>
+      <h1>🇻🇳 Vietnam &amp; Ho Chi Minh-staden</h1>
+      <p class="subtitle">
+        Samlad reseguide för 3 veckor: kaffe, craft beer, brutalism, speakeasies,
+        goth/darkwear, takbarer, streetfood, Côn Đảo &amp; Mui Ne.
+      </p>
+
+      <div class="route-strip">
+        <div class="route-item">
+          <span class="route-title">🌆 Ho Chi Minh-staden</span>
+          <span class="route-meta">ca 8–9 dagar · Bas i District 1</span>
+        </div>
+        <div class="route-arrow">→</div>
+        <div class="route-item">
+          <span class="route-title">🏝️ Côn Đảo</span>
+          <span class="route-meta">3 dagar · Phu Quy Express (5h 15m)</span>
+        </div>
+        <div class="route-arrow">→</div>
+        <div class="route-item">
+          <span class="route-title">🏜️ Mui Ne</span>
+          <span class="route-meta">ca 8–9 dagar · Limousine-minivan (2,5h)</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="changelog" id="changelog">
+      <div class="changelog-header">
+        <h2>🔎 Statuskontroll &amp; Viktiga uppdateringar (dec 2026)</h2>
+        <button class="btn-toggle" id="toggleChangelog" aria-expanded="true">Dölj</button>
+      </div>
+      <div class="changelog-body" id="changelogBody">
+        <div class="changelog-grid">
+          <div class="changelog-col">
+            <h3>❌ Stängt permanent</h3>
+            <ul>
+              <li><strong>The Observatory</strong> – Stängde permanent i slutet av oktober 2026.</li>
+              <li><strong>Rogue Saigon</strong> – Stängt (ersatt av japanska takbaren RONIN).</li>
+              <li><strong>Winking Seal Beer Co.</strong> – Baren i District 1 har stängt.</li>
+              <li><strong>Pet Me Cafe</strong> – Ursprungliga papegojkaféet har stängt.</li>
+            </ul>
+          </div>
+          <div class="changelog-col">
+            <h3>⚠️ Ändrat / Viktig info inför mars 2027</h3>
+            <ul>
+              <li><strong>Arcan Saigon</strong> – Originalet i Bình Thạnh stängde mars 2025, men har dykt upp på ny adress (41–43 Nam Kỳ Khởi Nghĩa, D1). Kolla Resident Advisor!</li>
+              <li><strong>Steersman Brewery</strong> – Đa Kao stängde april 2026; <strong>84 Phạm Viết Chánh (Bình Thạnh)</strong> är öppet.</li>
+              <li><strong>Phu Quy Express (Côn Đảo-färjan)</strong> – Pausad sept 2026–12 feb 2027, <strong>återstartar 13 feb 2027</strong>! Avgår HCMC → Côn Đảo 06:30 (mån, ons, lör) och tillbaka 12:00 (tis, tor, sön).</li>
+              <li><strong>Metro Line 1</strong> – Öppen sedan dec 2024! Tar er smidigt direkt till Suối Tiên Theme Park.</li>
+              <li><strong>11 Garmentory</strong> ligger i Phú Nhuận (Nguyễn Đình Chính) &amp; <strong>Deme Brewing</strong> på 393/7 Hai Bà Trưng, D3.</li>
+            </ul>
+          </div>
+          <div class="changelog-col">
+            <h3>✨ Nya liknande tips</h3>
+            <ul>
+              <li><strong>Underground/Techno:</strong> Luu Bar (Bình Thạnh), The Lighthouse (D1), SOMA Saigon (Thảo Điền), APLUS Saigon (D1).</li>
+              <li><strong>Mousserande &amp; Vin:</strong> 2 Lam Son (Park Hyatt, Champagne Fridays), MAD Wine Bar (Thảo Điền), The Refinery (D1), Quince / Esta.</li>
+              <li><strong>Brutalistiskt kaffe:</strong> The Cocoa Project (D1), Every Half Coffee Roasters (Ngô Văn Năm), Linh Coffee Shop.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls">
+      <div class="search-row">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Sök på namn, adress, stadsdel, öl, takbar, kaffe..."
+          aria-label="Sök i guiden"
+        />
+        <span class="result-count" id="resultCount">Visar 0 ställen</span>
+      </div>
+
+      <div class="filter-group">
+        <span class="filter-label">Kategori:</span>
+        <div class="chips" id="categoryChips"></div>
+      </div>
+
+      <div class="filter-row-split">
+        <div class="filter-group">
+          <span class="filter-label">Status:</span>
+          <div class="chips" id="statusChips"></div>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Märkning:</span>
+          <div class="chips" id="tagChips"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cards-grid" id="cardsGrid"></section>
+
+    <section class="practical-section" id="practicalSection">
+      <h2>🧳 Praktiska tips, Appar &amp; Grundregler</h2>
+      <div class="practical-grid" id="practicalGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Privat reseguide · Skapad från dina Google Drive-dokument &amp; verifierad december 2026.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
